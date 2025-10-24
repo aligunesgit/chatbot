@@ -1,0 +1,330 @@
+/* Grok-Style Full Page Chat */
+.grok-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.grok-header {
+  padding: 20px 40px;
+  border-bottom: 1px solid #e5e7eb;
+  background: white;
+}
+
+.grok-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 32px;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+.grok-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 20px;
+  overflow: hidden;
+}
+
+.grok-input-section {
+  margin-bottom: 40px;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.input-container:focus-within {
+  border-color: #667eea;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.grok-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  resize: none;
+  font-family: inherit;
+  color: #111827;
+  min-height: 24px;
+  max-height: 200px;
+}
+
+.grok-input::placeholder {
+  color: #9ca3af;
+}
+
+.grok-send-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.grok-send-btn:hover:not(:disabled) {
+  background: #5568d3;
+  transform: translateY(-1px);
+}
+
+.grok-send-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.grok-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 40px;
+}
+
+.grok-welcome {
+  text-align: center;
+  padding: 60px 20px;
+  color: #6b7280;
+}
+
+.grok-welcome h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 16px 0;
+}
+
+.grok-welcome p {
+  font-size: 18px;
+  margin: 0;
+  color: #6b7280;
+}
+
+.messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.grok-message {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.grok-message.user .message-content {
+  background: #f3f4f6;
+  margin-left: auto;
+  max-width: 80%;
+}
+
+.grok-message.assistant .message-content {
+  background: transparent;
+  max-width: 100%;
+}
+
+.message-content {
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #111827;
+}
+
+/* Markdown Styles */
+.message-content h1,
+.message-content h2,
+.message-content h3 {
+  margin: 16px 0 12px 0;
+  font-weight: 600;
+  color: #111827;
+}
+
+.message-content p {
+  margin: 12px 0;
+}
+
+.message-content ul,
+.message-content ol {
+  margin: 12px 0;
+  padding-left: 24px;
+}
+
+.message-content li {
+  margin: 8px 0;
+}
+
+.message-content strong {
+  font-weight: 600;
+  color: #111827;
+}
+
+.message-content a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid #667eea;
+}
+
+.message-content a:hover {
+  color: #5568d3;
+}
+
+.message-content code {
+  background: #f3f4f6;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+/* Typing Indicator */
+.typing {
+  display: flex;
+  gap: 6px;
+  padding: 12px 0;
+}
+
+.typing span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #9ca3af;
+  animation: typing 1.4s infinite;
+}
+
+.typing span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typing {
+  0%, 60%, 100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  30% {
+    transform: translateY(-8px);
+    opacity: 1;
+  }
+}
+
+/* Scrollbar */
+.grok-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.grok-messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.grok-messages::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .grok-header {
+    padding: 16px 20px;
+  }
+  
+  .logo-text {
+    font-size: 24px;
+  }
+  
+  .grok-content {
+    padding: 20px 16px;
+  }
+  
+  .grok-welcome h1 {
+    font-size: 36px;
+  }
+  
+  .message-content {
+    font-size: 14px;
+  }
+}
+
+/* Product Images */
+.message-content img {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 16px 0 12px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.message-content img:hover {
+  transform: scale(1.02);
+}
+
+/* Product Card Style */
+.message-content p:has(img) {
+  margin: 0;
+}
+
+/* Mobile Image Optimization */
+@media (max-width: 768px) {
+  .message-content img {
+    max-width: 100%;
+  }
+}
+
+/* Premium Product Card Style */
+.message-content > p:has(img) + p:has(strong) {
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  margin-top: -12px;
+}
+
+.message-content img {
+  border-radius: 12px 12px 0 0;
+  margin-bottom: 0;
+}

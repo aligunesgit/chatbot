@@ -1,0 +1,164 @@
+{
+  "store_name": "Example Ecommerce Store",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "123456789",
+      "title": "Premium Bluetooth Headphones",
+      "description": "High-quality sound with 30-hour battery life and active noise cancellation. Perfect for sports and daily use.",
+      "vendor": "TechBrand",
+      "product_type": "Electronics > Audio",
+      "tags": ["bluetooth", "headphones", "wireless", "anc", "sports"],
+      "price": "99.99",
+      "compare_at_price": "149.99",
+      "variants": [
+        {
+          "id": "var_001",
+          "title": "Black",
+          "price": "99.99",
+          "sku": "BT-HEADPHONE-BLACK",
+          "inventory_quantity": 50,
+          "available": true
+        },
+        {
+          "id": "var_002",
+          "title": "White",
+          "price": "99.99",
+          "sku": "BT-HEADPHONE-WHITE",
+          "inventory_quantity": 30,
+          "available": true
+        },
+        {
+          "id": "var_003",
+          "title": "Grey",
+          "price": "99.99",
+          "sku": "BT-HEADPHONE-GREY",
+          "inventory_quantity": 0,
+          "available": false
+        }
+      ],
+      "images": [
+        "https://example.com/images/headphone-1.jpg",
+        "https://example.com/images/headphone-2.jpg"
+      ],
+      "features": [
+        "Active Noise Cancellation (ANC)",
+        "30-hour battery life",
+        "Quick charge: 10 minutes for 5 hours",
+        "IPX4 water resistant",
+        "Multi-device connectivity"
+      ],
+      "specifications": {
+        "Bluetooth Version": "5.3",
+        "Range": "33 feet",
+        "Driver Size": "40mm",
+        "Frequency Response": "20Hz - 20kHz",
+        "Weight": "8.8oz"
+      },
+      "in_stock": true,
+      "url": "https://your-store.myshopify.com/products/premium-bluetooth-headphones"
+    },
+    {
+      "id": "987654321",
+      "title": "Smart Watch Pro",
+      "description": "Health tracking, sport modes, and 7-day battery life. GPS, heart rate monitor, and waterproof design.",
+      "vendor": "WatchTech",
+      "product_type": "Electronics > Wearables",
+      "tags": ["smartwatch", "fitness", "health", "gps", "waterproof"],
+      "price": "199.99",
+      "compare_at_price": "279.99",
+      "variants": [
+        {
+          "id": "var_004",
+          "title": "42mm - Black",
+          "price": "199.99",
+          "sku": "WATCH-PRO-42-BLACK",
+          "inventory_quantity": 25,
+          "available": true
+        },
+        {
+          "id": "var_005",
+          "title": "46mm - Silver",
+          "price": "229.99",
+          "sku": "WATCH-PRO-46-SILVER",
+          "inventory_quantity": 15,
+          "available": true
+        }
+      ],
+      "images": [
+        "https://example.com/images/smartwatch-1.jpg"
+      ],
+      "features": [
+        "AMOLED display",
+        "GPS + GLONASS",
+        "Heart rate monitor",
+        "Blood oxygen measurement",
+        "100+ sport modes",
+        "5ATM waterproof",
+        "7-day battery life"
+      ],
+      "specifications": {
+        "Display": "1.4 inch AMOLED",
+        "Resolution": "454x454 pixels",
+        "OS": "WearOS",
+        "Connectivity": "Bluetooth 5.0, Wi-Fi",
+        "Sensors": "Heart rate, SpO2, GPS, Gyroscope"
+      },
+      "in_stock": true,
+      "url": "https://your-store.myshopify.com/products/smart-watch-pro"
+    },
+    {
+      "id": "456789123",
+      "title": "Wireless Powerbank 20000mAh",
+      "description": "Wireless charging support with 20000mAh capacity portable charger. Charge 3 devices simultaneously.",
+      "vendor": "PowerPlus",
+      "product_type": "Electronics > Accessories",
+      "tags": ["powerbank", "wireless charging", "portable charger", "high capacity"],
+      "price": "49.99",
+      "compare_at_price": null,
+      "variants": [
+        {
+          "id": "var_006",
+          "title": "Standard",
+          "price": "49.99",
+          "sku": "PB-20000-WIRELESS",
+          "inventory_quantity": 100,
+          "available": true
+        }
+      ],
+      "images": [
+        "https://example.com/images/powerbank-1.jpg"
+      ],
+      "features": [
+        "20000mAh high capacity",
+        "Wireless Qi charging",
+        "2x USB-A + 1x USB-C ports",
+        "Fast charging support (PD 20W)",
+        "LED display (battery level)",
+        "Multiple protection system"
+      ],
+      "specifications": {
+        "Capacity": "20000mAh / 74Wh",
+        "Input": "USB-C PD 18W",
+        "Output": "USB-C PD 20W, USB-A QC 18W, Wireless 10W",
+        "Weight": "14oz",
+        "Size": "5.9 x 2.8 x 1 inches"
+      },
+      "in_stock": true,
+      "url": "https://your-store.myshopify.com/products/wireless-powerbank-20000mah"
+    }
+  ],
+  "categories": [
+    "Electronics",
+    "Audio",
+    "Wearables",
+    "Accessories"
+  ],
+  "shipping_info": {
+    "free_shipping_threshold": 50,
+    "estimated_delivery": "2-5 business days",
+    "regions": ["United States", "Canada"]
+  },
+  "return_policy": "30-day free returns",
+  "warranty_info": "2-year manufacturer warranty"
+}
